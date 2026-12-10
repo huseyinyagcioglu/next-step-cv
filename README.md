@@ -12,6 +12,7 @@ It reads the posting, learns your real background through short questions, and p
 - **Country and sector rules:** Turkey, US/UK, Germany/Europe; academic, tech and creative roles.
 - **Gap analysis and ATS score** (out of 100) with a table of missing keywords.
 - **Output** in Word, PDF, LaTeX or plain text, named `Name_Company_Position_CV`.
+- **Works beyond Claude:** adapters for ChatGPT, Gemini and `AGENTS.md`-based coding agents.
 - **Extra modules:** cover letter, interview prep (with mock interview), LinkedIn profile, and multiple CV versions from one master CV.
 
 ## How it works
@@ -38,6 +39,20 @@ cp -r next-step-cv/next-step-cv ~/.claude/skills/
 
 1. Zip the `next-step-cv` folder (the one containing `SKILL.md`).
 2. Go to **Settings > Capabilities > Skills** and upload the zip.
+
+### Other AI tools
+
+`SKILL.md` follows the open [Agent Skills](https://agentskills.io) format, so tools that support it (for example OpenAI Codex, Gemini CLI, GitHub Copilot and Cursor) can load the `next-step-cv` folder as is. Put it in that tool's skills folder; check the tool's docs for the exact path.
+
+For tools without skill support, use the ready-made files in [`adapters/`](adapters):
+
+| Platform | File | Setup |
+|---|---|---|
+| ChatGPT (Custom GPT) | [`adapters/chatgpt/instructions.md`](adapters/chatgpt/instructions.md) | Explore GPTs > Create > Configure. Paste the file into **Instructions** (it fits the 8,000-character limit). Optionally enable Code Interpreter so it can produce Word/PDF files. |
+| Gemini (Gem) | [`adapters/gemini/instructions.md`](adapters/gemini/instructions.md) | Gemini > Gems > New Gem. Paste the file into **Instructions** and save. |
+| Coding agents that read `AGENTS.md` | [`adapters/agents-md/AGENTS.md`](adapters/agents-md/AGENTS.md) | Copy it to the root of your project (or merge it into an existing `AGENTS.md`). |
+
+Any other chatbot: paste `adapters/chatgpt/instructions.md` as the system prompt or as the first message.
 
 ## Example prompts
 
