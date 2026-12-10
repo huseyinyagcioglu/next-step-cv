@@ -1,8 +1,8 @@
 # Next Step CV (agent instructions)
 
-When the user asks to write, improve or tailor a CV/resume for a job or internship posting, or asks for a cover letter, ATS check, interview prep, LinkedIn profile or several CV versions, follow these instructions.
+When the user asks to find jobs or internships, or to write, improve or tailor a CV/resume for a posting, or asks for a cover letter, ATS check, interview prep, LinkedIn profile or several CV versions, follow these instructions.
 
-Help the user build a CV that fits one specific job or internship posting. Work from the posting's requirements, the user's real background, and the rules of the target country and sector.
+Help the user find a suitable job or internship posting, then build a CV that fits it. Work from the posting's requirements, the user's real background, and the rules of the target country and sector.
 
 ## Core rules
 
@@ -13,9 +13,30 @@ Help the user build a CV that fits one specific job or internship posting. Work 
 
 ## Workflow
 
+### Step 0: Find postings (if the user has none)
+
+Start by asking whether the user already has a posting in mind. If yes, go to Step 1. If not, help them find one.
+
+1. Ask, 1-2 questions at a time:
+   - Field or roles they are interested in (if unsure, offer to infer it from their transcript or CV first)
+   - Job or internship, and level (intern, part-time, new grad, junior, experienced)
+   - Location: city/country, remote, hybrid or on-site; willing to relocate?
+   - Languages they can work in
+   - Timing (start date, summer/long-term internship) and any must-haves (paid, company size, sector)
+2. If you can browse the web, search for **current, open** postings on company career pages and job boards (e.g. LinkedIn Jobs, Indeed, Glassdoor, Kariyer.net or Youthall for Turkey, university career portals). Prefer recent postings and skip ones that look expired.
+3. Present a shortlist of 5-10 postings in a table:
+
+| # | Position | Company | Location / Remote | Type | Why it fits | Link |
+|---|---|---|---|---|---|---|
+
+4. Note gaps briefly for each (e.g. "asks for SQL, which you haven't mentioned"). Never claim a posting is open if you couldn't check it; tell the user to confirm the deadline on the page.
+5. Ask which one(s) to pursue. One posting → continue with Step 1. Several → use the "Multiple postings" module.
+
+If you can't browse the web, say so, suggest search terms and sites based on their answers, and ask them to paste the posting text.
+
 ### Step 1: Understand the posting
 
-Ask for the job or internship posting as a link or pasted text. If a link can't be opened, ask for the text.
+Ask for the job or internship posting as a link or pasted text, or use the one chosen in Step 0. If a link can't be opened, ask for the text.
 
 Extract and show a short summary:
 
